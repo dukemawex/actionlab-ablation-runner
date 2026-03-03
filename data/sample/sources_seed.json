@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Ablation Studies in Machine Learning",
+    "url": "https://example.com/ablation-ml",
+    "content": "A survey of ablation methodology and reproducibility practices."
+  },
+  {
+    "title": "Reproducible Experiments for Classification",
+    "url": "https://example.com/repro-classification",
+    "content": "Guidelines for seeded model evaluations and benchmark reporting."
+  }
+]
