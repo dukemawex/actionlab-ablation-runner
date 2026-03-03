@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: actionlab-ablation-runner
+    env: python
+    buildCommand: pip install -e .
+    startCommand: gunicorn -k uvicorn.workers.UvicornWorker actionlab.api:app --bind 0.0.0.0:$PORT
+    plan: free

@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "actionlab-ablation-runner"
+version = "0.1.0"
+description = "Reproducible ablation runner with reporting and paper drafting"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "ActionLab"}]
+dependencies = [
+  "pydantic>=2.6",
+  "pyyaml>=6.0",
+  "typer>=0.12",
+  "pandas>=2.2",
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "scikit-learn>=1.4",
+  "fastapi>=0.111",
+  "uvicorn>=0.30",
+  "requests>=2.31",
+  "mkdocs>=1.6",
+  "mkdocs-material>=9.5",
+]
+
+[project.optional-dependencies]
+ai = [
+  "google-generativeai>=0.7.2"
+]
+
+[project.scripts]
+actionlab = "actionlab.cli:app"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "ANN"]
+ignore = ["ANN001", "ANN401"]

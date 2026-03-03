@@ -1,0 +1,14 @@
+site_name: ActionLab Ablation Runner
+site_dir: site
+repo_url: https://github.com/example/actionlab-ablation-runner
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Config: config.md
+  - Results: results.md
+  - Ablation Table: ablations.md
+  - Figures: figures.md
+  - Sources: sources.md
+markdown_extensions:
+  - tables
